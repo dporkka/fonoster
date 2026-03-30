@@ -24,13 +24,13 @@
     "@influxdata/influxdb-client": "^1.35.0",
     "dotenv": "^16.4.7",
     "grpc-health-check": "^2.0.2",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "jsonwebtoken": "^9.0.2",
     "jwt-decode": "^4.0.0",
-    "nodemailer": "^6.9.13",
+    "nodemailer": "^8.0.4",
     "pb-util": "^1.0.3",
     "twilio": "^5.3.4",
-    "validator": "^13.12.0",
+    "validator": "^13.15.22",
     "zod-validation-error": "^3.3.0"
   },
   "files": [

@@ -59,7 +59,7 @@
     "@web/test-runner": "^0.18.2",
     "@web/test-runner-playwright": "^0.11.0",
     "mustache": "^4.2.0",
-    "rollup": "^4.18.0",
+    "rollup": "^4.59.0",
     "serve": "^14.2.3"
   },
   "gitHead": "d4aa82f7926c0f451d2f580c59ab812c74a7f579"
