@@ -24,7 +24,7 @@
     "@fonoster/common": "^0.12.15",
     "@fonoster/logger": "^0.12.6",
     "@fonoster/sdk": "^0.12.15",
-    "@modelcontextprotocol/sdk": "^1.4.0"
+    "@modelcontextprotocol/sdk": "^1.26.0"
   },
   "files": [
     "dist"
